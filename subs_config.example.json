@@ -1,0 +1,31 @@
+{
+  "global": {
+    "count": 5,
+    "base_dir": "reddit_save",
+    "delay": 3.0,
+    "max_requests": 60,
+    "workers": 4
+  },
+  "subs": {
+    "python": {
+      "mode": "top",
+      "after": null,
+      "downloaded": 0,
+      "success": 0,
+      "skipped": 0,
+      "failed": 0,
+      "last_run": 0,
+      "last_error": ""
+    },
+    "learnpython": {
+      "mode": "new",
+      "after": null,
+      "downloaded": 0,
+      "success": 0,
+      "skipped": 0,
+      "failed": 0,
+      "last_run": 0,
+      "last_error": ""
+    }
+  }
+}
